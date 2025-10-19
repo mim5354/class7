@@ -1,0 +1,23 @@
+body{
+    margin: ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.fc{
+    background: wheat;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    width: 300px;
+}
+h2{
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+p{
+   margin-bottom: 25px;
+   color: rgb(211, 120, 10);
+   font-size: 14px;
+}
